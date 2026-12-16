@@ -10,24 +10,20 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from copy import deepcopy
 
-# 1. Load Dataset
 data = load_breast_cancer()
 
 X = data.data
 y = data.target
 
-# 2. Split Dataset
 X_train, X_val, y_train, y_val = train_test_split(
     X, y, test_size=0.2, random_state=42, stratify=y
 )
 
-# 3. Scale Features
 scaler = StandardScaler()
 
 X_train = scaler.fit_transform(X_train)
 X_val = scaler.transform(X_val)
 
-# 4. Custom Dataset
 class CancerDataset(Dataset):
 
     def __init__(self, X, y):
@@ -44,7 +40,6 @@ class CancerDataset(Dataset):
 train_data = CancerDataset(X_train, y_train)
 val_data = CancerDataset(X_val, y_val)
 
-# 5. DataLoader
 train_loader = DataLoader(
     train_data, batch_size=32, shuffle=True
 )
@@ -53,7 +48,6 @@ val_loader = DataLoader(
     val_data, batch_size=32, shuffle=False
 )
 
-# 6. Build MLP Model
 class MLP(nn.Module):
 
     def __init__(self):
@@ -80,19 +74,16 @@ class MLP(nn.Module):
 
 model = MLP()
 
-# Print Parameters
 params = sum(p.numel() for p in model.parameters())
 
 print("Total Parameters:", params)
 
-# 7. Loss and Optimizer
 criterion = nn.CrossEntropyLoss()
 
 optimizer = optim.Adam(
     model.parameters(), lr=0.001
 )
 
-# 8. Training Function
 def accuracy(loader):
 
     model.eval()
@@ -112,9 +103,6 @@ def accuracy(loader):
             total += y_batch.size(0)
 
     return correct / total
-
-
-# 9. Training Loop with Early Stopping
 
 best_accuracy = 0
 best_loss = float("inf")
@@ -165,8 +153,6 @@ for epoch in range(40):
         print("Early Stopping!")
         break
 
-
-# 10. Load Saved Model
 model2 = MLP()
 
 model2.load_state_dict(
@@ -175,7 +161,6 @@ model2.load_state_dict(
 
 model2.eval()
 
-# 11. Check Reloaded Model Accuracy
 correct = 0
 total = 0
 
@@ -195,7 +180,6 @@ reloaded_accuracy = correct / total
 print("\nBest Validation Accuracy:", round(best_accuracy, 4))
 print("Reloaded Model Accuracy:", round(reloaded_accuracy, 4))
 
-# 12. Compare with Logistic Regression
 log_model = LogisticRegression(max_iter=1000)
 
 log_model.fit(X_train, y_train)
