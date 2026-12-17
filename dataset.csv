@@ -1,0 +1,301 @@
+text,label
+I love the movie,positive
+The movie is excellent,positive
+I really like the movie,positive
+The movie is amazing,positive
+I am happy with the movie,positive
+The movie is wonderful,positive
+The movie is fantastic,positive
+I enjoyed the movie,positive
+The movie is perfect,positive
+The movie is very good,positive
+I love the food,positive
+The food is excellent,positive
+I really like the food,positive
+The food is amazing,positive
+I am happy with the food,positive
+The food is wonderful,positive
+The food is fantastic,positive
+I enjoyed the food,positive
+The food is perfect,positive
+The food is very good,positive
+I love the phone,positive
+The phone is excellent,positive
+I really like the phone,positive
+The phone is amazing,positive
+I am happy with the phone,positive
+The phone is wonderful,positive
+The phone is fantastic,positive
+I enjoyed the phone,positive
+The phone is perfect,positive
+The phone is very good,positive
+I love the service,positive
+The service is excellent,positive
+I really like the service,positive
+The service is amazing,positive
+I am happy with the service,positive
+The service is wonderful,positive
+The service is fantastic,positive
+I enjoyed the service,positive
+The service is perfect,positive
+The service is very good,positive
+I love the product,positive
+The product is excellent,positive
+I really like the product,positive
+The product is amazing,positive
+I am happy with the product,positive
+The product is wonderful,positive
+The product is fantastic,positive
+I enjoyed the product,positive
+The product is perfect,positive
+The product is very good,positive
+I love the hotel,positive
+The hotel is excellent,positive
+I really like the hotel,positive
+The hotel is amazing,positive
+I am happy with the hotel,positive
+The hotel is wonderful,positive
+The hotel is fantastic,positive
+I enjoyed the hotel,positive
+The hotel is perfect,positive
+The hotel is very good,positive
+I love the book,positive
+The book is excellent,positive
+I really like the book,positive
+The book is amazing,positive
+I am happy with the book,positive
+The book is wonderful,positive
+The book is fantastic,positive
+I enjoyed the book,positive
+The book is perfect,positive
+The book is very good,positive
+I love the music,positive
+The music is excellent,positive
+I really like the music,positive
+The music is amazing,positive
+I am happy with the music,positive
+The music is wonderful,positive
+The music is fantastic,positive
+I enjoyed the music,positive
+The music is perfect,positive
+The music is very good,positive
+I love the camera,positive
+The camera is excellent,positive
+I really like the camera,positive
+The camera is amazing,positive
+I am happy with the camera,positive
+The camera is wonderful,positive
+The camera is fantastic,positive
+I enjoyed the camera,positive
+The camera is perfect,positive
+The camera is very good,positive
+I love the computer,positive
+The computer is excellent,positive
+I really like the computer,positive
+The computer is amazing,positive
+I am happy with the computer,positive
+The computer is wonderful,positive
+The computer is fantastic,positive
+I enjoyed the computer,positive
+The computer is perfect,positive
+The computer is very good,positive
+I hate the movie,negative
+The movie is terrible,negative
+I dislike the movie,negative
+The movie is horrible,negative
+I am unhappy with the movie,negative
+The movie is disappointing,negative
+The movie is awful,negative
+I regret buying the movie,negative
+The movie is very bad,negative
+The movie is poor,negative
+I hate the food,negative
+The food is terrible,negative
+I dislike the food,negative
+The food is horrible,negative
+I am unhappy with the food,negative
+The food is disappointing,negative
+The food is awful,negative
+I regret buying the food,negative
+The food is very bad,negative
+The food is poor,negative
+I hate the phone,negative
+The phone is terrible,negative
+I dislike the phone,negative
+The phone is horrible,negative
+I am unhappy with the phone,negative
+The phone is disappointing,negative
+The phone is awful,negative
+I regret buying the phone,negative
+The phone is very bad,negative
+The phone is poor,negative
+I hate the service,negative
+The service is terrible,negative
+I dislike the service,negative
+The service is horrible,negative
+I am unhappy with the service,negative
+The service is disappointing,negative
+The service is awful,negative
+I regret buying the service,negative
+The service is very bad,negative
+The service is poor,negative
+I hate the product,negative
+The product is terrible,negative
+I dislike the product,negative
+The product is horrible,negative
+I am unhappy with the product,negative
+The product is disappointing,negative
+The product is awful,negative
+I regret buying the product,negative
+The product is very bad,negative
+The product is poor,negative
+I hate the hotel,negative
+The hotel is terrible,negative
+I dislike the hotel,negative
+The hotel is horrible,negative
+I am unhappy with the hotel,negative
+The hotel is disappointing,negative
+The hotel is awful,negative
+I regret buying the hotel,negative
+The hotel is very bad,negative
+The hotel is poor,negative
+I hate the book,negative
+The book is terrible,negative
+I dislike the book,negative
+The book is horrible,negative
+I am unhappy with the book,negative
+The book is disappointing,negative
+The book is awful,negative
+I regret buying the book,negative
+The book is very bad,negative
+The book is poor,negative
+I hate the music,negative
+The music is terrible,negative
+I dislike the music,negative
+The music is horrible,negative
+I am unhappy with the music,negative
+The music is disappointing,negative
+The music is awful,negative
+I regret buying the music,negative
+The music is very bad,negative
+The music is poor,negative
+I hate the camera,negative
+The camera is terrible,negative
+I dislike the camera,negative
+The camera is horrible,negative
+I am unhappy with the camera,negative
+The camera is disappointing,negative
+The camera is awful,negative
+I regret buying the camera,negative
+The camera is very bad,negative
+The camera is poor,negative
+I hate the computer,negative
+The computer is terrible,negative
+I dislike the computer,negative
+The computer is horrible,negative
+I am unhappy with the computer,negative
+The computer is disappointing,negative
+The computer is awful,negative
+I regret buying the computer,negative
+The computer is very bad,negative
+The computer is poor,negative
+I saw the movie,neutral
+The movie is available,neutral
+I purchased the movie,neutral
+The movie is on the table,neutral
+I use the movie,neutral
+The movie is in the shop,neutral
+I received the movie,neutral
+The movie is new,neutral
+I checked the movie,neutral
+The movie is ready,neutral
+I saw the food,neutral
+The food is available,neutral
+I purchased the food,neutral
+The food is on the table,neutral
+I use the food,neutral
+The food is in the shop,neutral
+I received the food,neutral
+The food is new,neutral
+I checked the food,neutral
+The food is ready,neutral
+I saw the phone,neutral
+The phone is available,neutral
+I purchased the phone,neutral
+The phone is on the table,neutral
+I use the phone,neutral
+The phone is in the shop,neutral
+I received the phone,neutral
+The phone is new,neutral
+I checked the phone,neutral
+The phone is ready,neutral
+I saw the service,neutral
+The service is available,neutral
+I purchased the service,neutral
+The service is on the table,neutral
+I use the service,neutral
+The service is in the shop,neutral
+I received the service,neutral
+The service is new,neutral
+I checked the service,neutral
+The service is ready,neutral
+I saw the product,neutral
+The product is available,neutral
+I purchased the product,neutral
+The product is on the table,neutral
+I use the product,neutral
+The product is in the shop,neutral
+I received the product,neutral
+The product is new,neutral
+I checked the product,neutral
+The product is ready,neutral
+I saw the hotel,neutral
+The hotel is available,neutral
+I purchased the hotel,neutral
+The hotel is on the table,neutral
+I use the hotel,neutral
+The hotel is in the shop,neutral
+I received the hotel,neutral
+The hotel is new,neutral
+I checked the hotel,neutral
+The hotel is ready,neutral
+I saw the book,neutral
+The book is available,neutral
+I purchased the book,neutral
+The book is on the table,neutral
+I use the book,neutral
+The book is in the shop,neutral
+I received the book,neutral
+The book is new,neutral
+I checked the book,neutral
+The book is ready,neutral
+I saw the music,neutral
+The music is available,neutral
+I purchased the music,neutral
+The music is on the table,neutral
+I use the music,neutral
+The music is in the shop,neutral
+I received the music,neutral
+The music is new,neutral
+I checked the music,neutral
+The music is ready,neutral
+I saw the camera,neutral
+The camera is available,neutral
+I purchased the camera,neutral
+The camera is on the table,neutral
+I use the camera,neutral
+The camera is in the shop,neutral
+I received the camera,neutral
+The camera is new,neutral
+I checked the camera,neutral
+The camera is ready,neutral
+I saw the computer,neutral
+The computer is available,neutral
+I purchased the computer,neutral
+The computer is on the table,neutral
+I use the computer,neutral
+The computer is in the shop,neutral
+I received the computer,neutral
+The computer is new,neutral
+I checked the computer,neutral
+The computer is ready,neutral
